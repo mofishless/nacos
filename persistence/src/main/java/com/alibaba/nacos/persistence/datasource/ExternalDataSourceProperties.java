@@ -37,7 +37,7 @@ import static com.alibaba.nacos.common.utils.CollectionUtils.getOrDefault;
  */
 public class ExternalDataSourceProperties {
     
-    private static final String JDBC_DRIVER_NAME = "com.mysql.cj.jdbc.Driver";
+    private static final String JDBC_DRIVER_NAME = "com.kingbase8.Driver";
     
     private static final String TEST_QUERY = "SELECT 1";
     

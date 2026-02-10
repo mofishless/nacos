@@ -58,11 +58,11 @@ class MapperManagerTest {
             
             @Override
             public String getDataSource() {
-                return DataSourceConstant.MYSQL;
+                return DataSourceConstant.KINGBASE;
             }
         });
         MapperManager instance = MapperManager.instance(false);
-        Mapper mapper = instance.findMapper(DataSourceConstant.MYSQL, "test");
+        Mapper mapper = instance.findMapper(DataSourceConstant.KINGBASE, "test");
         assertNotNull(mapper);
     }
     
@@ -70,7 +70,7 @@ class MapperManagerTest {
     void testFindMapper() {
         testJoin();
         MapperManager instance = MapperManager.instance(false);
-        Mapper mapper = instance.findMapper(DataSourceConstant.MYSQL, "test");
+        Mapper mapper = instance.findMapper(DataSourceConstant.KINGBASE, "test");
         assertNotNull(mapper);
     }
     
@@ -78,7 +78,7 @@ class MapperManagerTest {
     void testEnableDataSourceLogJoin() {
         MapperManager.join(new TestMapper());
         MapperManager instance = MapperManager.instance(true);
-        ConfigInfoGrayMapper mapper = instance.findMapper(DataSourceConstant.MYSQL, "enable_data_source_log_test");
+        ConfigInfoGrayMapper mapper = instance.findMapper(DataSourceConstant.KINGBASE, "enable_data_source_log_test");
         assertNotNull(mapper);
     }
     
